@@ -441,8 +441,8 @@ body.book #toc,body.book #preamble,body.book h1.sect0,body.book .sect1>h2{page-b
 <div class="details">
 <span id="author" class="author">Franco Curotto</span><br>
 <span id="email" class="email"><a href="mailto:fcurotto@das.uchile.cl">fcurotto@das.uchile.cl</a></span><br>
-<span id="revnumber">version 1.1,</span>
-<span id="revdate">2026-11-26</span>
+<span id="revnumber">version 1.2,</span>
+<span id="revdate">2026-12-02</span>
 </div>
 <div id="toc" class="toc">
 <div id="toctitle">Table of Contents</div>
@@ -572,13 +572,16 @@ body.book #toc,body.book #preamble,body.book h1.sect0,body.book .sect1>h2{page-b
 </li>
 </ol>
 </div>
+<div class="paragraph">
+<p>The engineer must consult with the supervisor for the correct training needed for each equipment that will be used.</p>
+</div>
 </div>
 </div>
 <div class="exampleblock">
 <div class="title"><span class="image"><img src="images/emojis/rule.svg" alt="rule" width="16"></span> Rule 3 - <strong>Accidents</strong></div>
 <div class="content">
 <div class="paragraph">
-<p>Accidents and near misses that cause, or could have caused, injury or damage to laboratory equipment <strong>must be reported</strong> to the supervisor immediately.</p>
+<p>Accidents and near misses that cause, or could have caused, injures to people or damage to laboratory equipment <strong>must be reported</strong> to the supervisor immediately.</p>
 </div>
 </div>
 </div>
@@ -594,7 +597,7 @@ body.book #toc,body.book #preamble,body.book h1.sect0,body.book .sect1>h2{page-b
 <div class="title"><span class="image"><img src="images/emojis/rule.svg" alt="rule" width="16"></span> Rule 5 - <strong>Faulty Equipment</strong></div>
 <div class="content">
 <div class="paragraph">
-<p>If an engineer finds faulty equipment or a malfunctioning device, they <strong>must report it</strong> to the supervisor immediately, even if they did not cause the fault. Once the fault has been identified and reported, the equipment must be <strong>labeled with a sticker</strong> describing the problem. If an engineer finds a damaged cable, they must be removed from service, cut it and dispose of it.</p>
+<p>If an engineer finds faulty equipment or a malfunctioning device, they <strong>must report it</strong> to the supervisor immediately, even if they did not cause the fault. Once the fault has been identified and reported, the equipment must be <strong>labeled with a sticker</strong> describing the problem. If an engineer finds a damaged cable, they must disconnect it from any setup, cut it and dispose of it.</p>
 </div>
 </div>
 </div>
@@ -662,7 +665,7 @@ body.book #toc,body.book #preamble,body.book h1.sect0,body.book .sect1>h2{page-b
 </dd>
 <dt class="hdlist1">Task Start Date</dt>
 <dd>
-<p>A task&#8217;s start date is the date is assigned to an engineer.</p>
+<p>A task&#8217;s start date is defined as the date it is assigned to an engineer.</p>
 </dd>
 <dt class="hdlist1">Completed Tasks</dt>
 <dd>
@@ -692,7 +695,7 @@ body.book #toc,body.book #preamble,body.book h1.sect0,body.book .sect1>h2{page-b
 </dd>
 <dt class="hdlist1">Repositories</dt>
 <dd>
-<p>Each engineer is responsible for organizing project code clearly within repositories. Repository names must follow this convention: <code>&lt;PROJECT&gt;-&lt;RepositoryName&gt;</code> (note the capitalization).</p>
+<p>Each engineer is responsible for organizing project code clearly within repositories. Repository names must follow this convention: <code>&lt;PROJECT&gt;-&lt;Repository-Name&gt;</code> (note the capitalization, for example, MWL-Tasks-Summary).</p>
 </dd>
 <dt class="hdlist1">Committing</dt>
 <dd>
@@ -723,7 +726,7 @@ body.book #toc,body.book #preamble,body.book h1.sect0,body.book .sect1>h2{page-b
 </dd>
 <dt class="hdlist1">Backups</dt>
 <dd>
-<p>Like source code, electronic designs should be backed up regularly to <a href="https://github.com"><span class="image"><img src="images/logos/github.svg" alt="github" width="16"></span> GitHub</a> and follow the repository naming convention <code>&lt;PROJECT&gt;-&lt;RepositoryName&gt;</code>. Schematics, PCB layouts, manufacturing output, and other files produced during the design process should be included in the repository. The following is an example of a recommended repository structure:</p>
+<p>Like source code, electronic designs should be backed up regularly to <a href="https://github.com"><span class="image"><img src="images/logos/github.svg" alt="github" width="16"></span> GitHub</a>. Schematics, PCB layouts, manufacturing output, and other files produced during the design process should be included in the repository. The following is an example of a recommended repository structure:</p>
 </dd>
 </dl>
 </div>
@@ -892,7 +895,7 @@ body.book #toc,body.book #preamble,body.book h1.sect0,body.book .sect1>h2{page-b
 <div class="olist arabic">
 <ol class="arabic">
 <li>
-<p>The engineer must prepare a <em>Visit Report</em> describing the results of the visit, any discussion of next steps, and any other relevant information. The report may be a PDF document or a detailed message in <a href="https://discord.com"><span class="image"><img src="images/logos/discord.svg" alt="discord" width="16"></span> Discord</a>.</p>
+<p>The engineer must prepare a <em>Visit Report</em> describing the results of the visit, whether the objectives were achieved or not, any discussion of next steps, and any other relevant information. The report may be a PDF document or a detailed message in <a href="https://discord.com"><span class="image"><img src="images/logos/discord.svg" alt="discord" width="16"></span> Discord</a>.</p>
 </li>
 <li>
 <p>The engineer must return all tools and PPE taken on the visit to their designated locations in the laboratory.</p>
@@ -1001,6 +1004,11 @@ Where Σ denotes the sum across all tasks assigned to an engineer.</p>
 <td class="tableblock halign-left valign-top"><p class="tableblock">2026-11-26</p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Added external verification for field visit installations.</p></td>
 </tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">v1.2</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">2026-12-02</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Clarification on some rules.</p></td>
+</tr>
 </tbody>
 </table>
 </div>
@@ -1008,8 +1016,8 @@ Where Σ denotes the sum across all tasks assigned to an engineer.</p>
 </div>
 <div id="footer">
 <div id="footer-text">
-Version 1.1<br>
-Last updated 2026-11-26 11:16:36 -0300
+Version 1.2<br>
+Last updated 2026-12-02 16:59:28 -0300
 </div>
 </div>
 </body>

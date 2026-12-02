@@ -3,7 +3,7 @@
 :title-logo-image: image:images/logos/mwl-v2.1.png[top=5%,align=left,pdfwidth=6cm]
 :toc:
 Franco Curotto <fcurotto@das.uchile.cl>
-v1.1, {docdate}
+v1.2, {docdate}
 
 // definitions
 :iconwidth: 16
@@ -66,11 +66,13 @@ Every engineer *must receive training* from their supervisor at least once befor
 1. The first time, the supervisor demonstrates how to use the equipment while the trainee observes and takes notes.
 2. The second time, the trainee operates the equipment while the supervisor monitors its correct operation.
 3. The third time, the trainee may use the equipment without supervision, provided the supervisor considers them sufficiently competent to do so. The trainee must be able to contact the supervisor if they encounter a problem or have a question.
+
+The engineer must consult with the supervisor for the correct training needed for each equipment that will be used.
 ====
 
 .{rule} Rule 3 - *Accidents*
 ====
-Accidents and near misses that cause, or could have caused, injury or damage to laboratory equipment *must be reported* to the supervisor immediately.
+Accidents and near misses that cause, or could have caused, injures to people or damage to laboratory equipment *must be reported* to the supervisor immediately.
 ====
 
 .{rule} Rule 4 - *Order*
@@ -80,7 +82,7 @@ After each experiment and at the end of each workday, every engineer *must retur
 
 .{rule} Rule 5 - *Faulty Equipment*
 ====
-If an engineer finds faulty equipment or a malfunctioning device, they *must report it* to the supervisor immediately, even if they did not cause the fault. Once the fault has been identified and reported, the equipment must be *labeled with a sticker* describing the problem. If an engineer finds a damaged cable, they must be removed from service, cut it and dispose of it.
+If an engineer finds faulty equipment or a malfunctioning device, they *must report it* to the supervisor immediately, even if they did not cause the fault. Once the fault has been identified and reported, the equipment must be *labeled with a sticker* describing the problem. If an engineer finds a damaged cable, they must disconnect it from any setup, cut it and dispose of it.
 ====
 
 .{rule} Rule 6 - *Cleaning*
@@ -110,7 +112,7 @@ The following attributes must be entered and kept up to date for each task:
 - Due date
 - Priority
 Task Start Date::
-A task's start date is the date is assigned to an engineer.
+A task's start date is defined as the date it is assigned to an engineer.
 Completed Tasks::
 Tasks must be marked as "`completed`" as soon as possible after the work is finished.
 
@@ -123,7 +125,7 @@ All source code written for laboratory projects must be managed using https://gi
 Git::
 Using https://git-scm.com[Git] correctly is essential for developing and maintaining source code. Engineers should follow Git best practices, such as those described in https://dev.to/aneeqakhan/best-practices-for-git-and-version-control-588m.
 Repositories::
-Each engineer is responsible for organizing project code clearly within repositories. Repository names must follow this convention: `<PROJECT>-<RepositoryName>` (note the capitalization).
+Each engineer is responsible for organizing project code clearly within repositories. Repository names must follow this convention: `<PROJECT>-<Repository-Name>` (note the capitalization, for example, MWL-Tasks-Summary).
 Committing::
 Coding tasks in {asana} should be marked as completed only after the relevant code has been committed and pushed to the {github} repository.
 Project Structure::
@@ -137,7 +139,7 @@ AI tools for coding (including large language models and agents) may be used in 
 Software::
 The laboratory does not mandate a specific software suite for electronic design. However, http://kicad.org[KiCad] is recommended because it is free and open source. Engineers may use other software, provided they have access to it and can export the project to KiCad.
 Backups::
-Like source code, electronic designs should be backed up regularly to {github} and follow the repository naming convention `<PROJECT>-<RepositoryName>`. Schematics, PCB layouts, manufacturing output, and other files produced during the design process should be included in the repository. The following is an example of a recommended repository structure:
+Like source code, electronic designs should be backed up regularly to {github}. Schematics, PCB layouts, manufacturing output, and other files produced during the design process should be included in the repository. The following is an example of a recommended repository structure:
 ----
 my_project/
 ├── my_project.kicad_pro
@@ -202,7 +204,7 @@ During the Visit::
 . In particular, the engineer must photograph the final setup after completing the work.
 . If an accident or near miss occurs, or if a device is damaged, the engineer must report it immediately to the Laboratory Manager.
 After the Visit::
-. The engineer must prepare a _Visit Report_ describing the results of the visit, any discussion of next steps, and any other relevant information. The report may be a PDF document or a detailed message in {discord}.
+. The engineer must prepare a _Visit Report_ describing the results of the visit, whether the objectives were achieved or not, any discussion of next steps, and any other relevant information. The report may be a PDF document or a detailed message in {discord}.
 . The engineer must return all tools and PPE taken on the visit to their designated locations in the laboratory.
 
 == Performance Reviews
@@ -242,4 +244,5 @@ In addition, a qualitative review is conducted in which the engineer is evaluate
 |Version | Date       | Details         
 | v1.0   | 2026-11-19 | Initial release.
 | v1.1   | 2026-11-26 | Added external verification for field visit installations.
+| v1.2   | 2026-12-02 | Clarification on some rules.
 |=========================================
